@@ -14,10 +14,10 @@ import java.util.List;
 
 
 public abstract class BasePage {
-    static WebDriver driver;
+    protected WebDriver driver;
 
-    public static void setDriver(WebDriver wd) {
-        driver = wd;
+    public void setDriver(WebDriver wd) {
+        this.driver = wd;
     }
 
     @FindBy(xpath = "//div[@class='error']")

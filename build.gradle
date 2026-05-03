@@ -30,3 +30,9 @@ task smoketests_positives(type: Test){
         suites 'src/test/resources/smoketests_positives.xml'
     }
 }
+
+task smoketests_negatives(type: Test){
+    useTestNG(){
+        suites 'src/test/resources/smoketests_negatives.xml'
+    }
+}

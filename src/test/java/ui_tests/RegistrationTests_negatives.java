@@ -119,7 +119,7 @@ public class RegistrationTests_negatives extends AppManager {
         softAssert.assertAll();
 
     }
-    // при незаполнении других 3х полей в регистрации - результат аналогичен как с EmptyLastName (тест проходит)
+
 
     @Test(groups = "negative")
     public void registrationNegativeTest_WithDigitInName() {

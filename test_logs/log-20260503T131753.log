@@ -1,0 +1,411 @@
+13:17:53.249 [Test worker] INFO  utils.TestNGListener - Information of start test: Sun May 03 13:17:53 IDT 2026
+13:17:53.289 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:17:53.289078
+13:17:56.954 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:17:58.485 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:17:58.487 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongEmail_Empty
+13:17:58.786 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:17:58.814 [Test worker] INFO  utils.WDListener - Before click a
+13:17:59.569 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:17:59.862 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:17:59.944 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:00.121 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:18:00.200 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:00.223 [Test worker] INFO  utils.WDListener - Before click button
+13:18:00.474 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:00.853 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] test failed -->loginNegativeTest_WrongEmail_Empty
+13:18:00.853 [Test worker] ERROR utils.TestNGListener - Error
+13:18:00.859 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:00.859042200
+13:18:02.437 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:03.964 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:03.966 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WOSpecSymbol
+13:18:04.028 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:04.049 [Test worker] INFO  utils.WDListener - Before click a
+13:18:04.483 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:04.729 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:04.791 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:05.023 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [BSas1244]
+13:18:05.078 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:05.102 [Test worker] INFO  utils.WDListener - Before click button
+13:18:05.319 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:05.403 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:05.460 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:05.771 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:06.079 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:06.371 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:06.671 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:06.707 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WOSpecSymbol
+13:18:06.707 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:06.707240400
+13:18:08.146 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:09.691 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:09.693 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithHebrewLetters
+13:18:09.762 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:09.783 [Test worker] INFO  utils.WDListener - Before click a
+13:18:10.159 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:10.263 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:10.298 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:10.458 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Bsaלללל1]
+13:18:10.506 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:10.527 [Test worker] INFO  utils.WDListener - Before click button
+13:18:10.735 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:10.766 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:10.790 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:11.101 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:11.416 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:11.728 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:12.028 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:12.055 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithHebrewLetters
+13:18:12.055 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:12.055526800
+13:18:13.587 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:15.105 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:15.107 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithRussianLetters
+13:18:15.142 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:15.157 [Test worker] INFO  utils.WDListener - Before click a
+13:18:15.511 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:15.624 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:15.651 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:15.771 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [BsaФФФФ1]
+13:18:15.797 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:15.808 [Test worker] INFO  utils.WDListener - Before click button
+13:18:15.953 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:15.976 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:15.995 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:16.297 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:16.584 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:16.862 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:17.140 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:17.168 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithRussianLetters
+13:18:17.172 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:17.172389900
+13:18:18.504 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:19.802 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:19.803 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithoutBigEnglishLetter
+13:18:19.834 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:19.860 [Test worker] INFO  utils.WDListener - Before click a
+13:18:20.253 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:20.358 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:20.393 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:20.488 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [bsasss1@]
+13:18:20.514 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:20.518 [Test worker] INFO  utils.WDListener - Before click button
+13:18:20.620 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:20.642 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:20.657 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:20.947 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:21.230 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:21.524 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:21.831 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:21.871 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithoutBigEnglishLetter
+13:18:21.871 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:21.871398600
+13:18:23.107 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:24.477 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:24.480 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithoutDigit
+13:18:24.533 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:24.554 [Test worker] INFO  utils.WDListener - Before click a
+13:18:25.031 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:25.128 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:25.181 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:25.300 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [BSassss!]
+13:18:25.340 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:25.363 [Test worker] INFO  utils.WDListener - Before click button
+13:18:25.565 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:25.673 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:25.740 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:26.038 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:26.311 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:26.608 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:26.887 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:26.910 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithoutDigit
+13:18:26.912 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:26.912359500
+13:18:28.236 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:29.734 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:29.735 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithoutLenghLessThan8Characters
+13:18:29.791 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:29.803 [Test worker] INFO  utils.WDListener - Before click a
+13:18:30.248 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:30.345 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:30.378 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:30.512 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Bsa1#]
+13:18:30.586 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:30.607 [Test worker] INFO  utils.WDListener - Before click button
+13:18:30.786 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:30.808 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:30.831 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:31.107 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:31.392 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:31.660 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:31.962 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:32.003 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithoutLenghLessThan8Characters
+13:18:32.004 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:32.004329200
+13:18:33.390 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:34.905 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:34.905 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithoutSmallEnglishLetter
+13:18:34.964 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:34.984 [Test worker] INFO  utils.WDListener - Before click a
+13:18:35.411 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:35.566 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:35.608 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:35.790 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [BSASSS1@]
+13:18:35.824 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:35.842 [Test worker] INFO  utils.WDListener - Before click button
+13:18:36.037 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:36.058 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:36.072 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:36.361 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:36.638 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:36.934 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:37.223 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:37.258 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithoutSmallEnglishLetter
+13:18:37.258 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:37.258622100
+13:18:38.515 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:39.924 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:39.926 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] start test -->loginNegativeTest_WrongPassword_WithoutSpecialCharacter
+13:18:39.985 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+13:18:40.003 [Test worker] INFO  utils.WDListener - Before click a
+13:18:40.418 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:40.523 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:18:40.550 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:40.632 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Bsassss]
+13:18:40.656 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:18:40.664 [Test worker] INFO  utils.WDListener - Before click button
+13:18:40.774 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:40.793 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:40.828 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:41.108 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:41.395 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:41.661 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:18:41.971 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:18:41.994 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_negatives] success test -->loginNegativeTest_WrongPassword_WithoutSpecialCharacter
+13:18:42.002 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:42.002319700
+13:18:43.266 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:44.754 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:44.798 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:18:44.812 [Test worker] INFO  utils.WDListener - Before click a
+13:18:45.249 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithAllEmptyFields
+13:18:45.273 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:18:45.342 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:18:45.369 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:18:45.462 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:18:45.494 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:45.615 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:18:45.666 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:45.790 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:18:45.834 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:18:45.897 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:18:45.990 [Forwarding actions on session c75ef058a97c8b9aa688d9f6d7a0f887 to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:18:51.168 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:18:51.187 [Test worker] INFO  utils.WDListener - Before click button
+13:18:51.323 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:18:52.011 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithAllEmptyFields
+13:18:52.013 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:18:52.013604800
+13:18:53.553 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:18:54.958 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:18:55.022 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:18:55.042 [Test worker] INFO  utils.WDListener - Before click a
+13:18:55.650 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithDigitInName
+13:18:55.680 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:18:55.782 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [8]
+13:18:55.810 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:18:55.931 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victorov]
+13:18:55.957 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:18:56.064 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor4445@smd.com]
+13:18:56.096 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:18:56.275 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Password1234!]
+13:18:56.304 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:18:56.391 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:18:56.457 [Forwarding actions on session d467a359df1566cd818eeff891cb1eef to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:01.647 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:01.668 [Test worker] INFO  utils.WDListener - Before click button
+13:19:01.908 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:01.909 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithDigitInName
+13:19:01.911 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:01.911421900
+13:19:03.458 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:05.048 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:05.109 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:19:05.128 [Test worker] INFO  utils.WDListener - Before click a
+13:19:05.503 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithEmptyCheckBox
+13:19:05.526 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:19:05.680 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victor]
+13:19:05.714 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:19:05.859 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victorov]
+13:19:05.887 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:19:05.987 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:19:06.011 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:19:06.122 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Password123#]
+13:19:06.154 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:06.164 [Test worker] INFO  utils.WDListener - Before click button
+13:19:06.371 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:06.372 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithEmptyCheckBox
+13:19:06.373 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:06.373422900
+13:19:07.766 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:09.015 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:09.061 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:19:09.086 [Test worker] INFO  utils.WDListener - Before click a
+13:19:09.567 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithEmptyLastName
+13:19:09.599 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:19:09.677 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victor]
+13:19:09.698 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:19:09.763 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:19:09.799 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:19:09.917 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:19:09.949 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:19:10.158 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Password123#]
+13:19:10.200 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:10.278 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:10.370 [Forwarding actions on session 11e2c9e819471b846b0164856ed11135 to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:15.568 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:15.592 [Test worker] INFO  utils.WDListener - Before click button
+13:19:15.743 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:15.818 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithEmptyLastName
+13:19:15.818 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:15.818646800
+13:19:17.335 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:18.520 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:18.556 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:19:18.572 [Test worker] INFO  utils.WDListener - Before click a
+13:19:19.050 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithPopUpPage
+13:19:19.072 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:19:19.226 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victor]
+13:19:19.281 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:19:19.494 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victorov]
+13:19:19.534 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:19:19.665 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [sima_simonova370@gmail.com]
+13:19:19.704 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:19:19.836 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Pqwerty453!]
+13:19:19.862 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:19.899 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:19.958 [Forwarding actions on session 6d301964dea104cbf9bc179a0dc27a8f to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:25.172 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:25.192 [Test worker] INFO  utils.WDListener - Before click button
+13:19:25.405 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:25.443 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:25.467 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:25.754 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:26.046 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:26.329 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:26.620 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:19:26.662 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithPopUpPage
+13:19:26.670 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:26.670486200
+13:19:28.325 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:29.590 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:29.617 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:19:29.633 [Test worker] INFO  utils.WDListener - Before click a
+13:19:29.988 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithSoftAssert
+13:19:30.011 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:19:30.091 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victor]
+13:19:30.110 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:19:30.180 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Victorov]
+13:19:30.202 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:19:30.281 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Vic@mail.ru]
+13:19:30.321 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:19:30.453 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Pqwerty453!]
+13:19:30.477 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:30.531 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:30.609 [Forwarding actions on session 7ca227054c80fbd58a9ecaef406b05a8 to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:35.810 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:35.833 [Test worker] INFO  utils.WDListener - Before click button
+13:19:35.990 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:36.117 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithSoftAssert
+13:19:36.119 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:36.119286
+13:19:37.823 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:39.198 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:39.229 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Sign up']
+13:19:39.253 [Test worker] INFO  utils.WDListener - Before click a
+13:19:39.699 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] start test -->registrationNegativeTest_WithSpaceInFirstName
+13:19:39.722 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: name
+13:19:39.873 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [ ]
+13:19:39.913 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: lastName
+13:19:40.090 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [dtrye]
+13:19:40.112 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+13:19:40.215 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+13:19:40.240 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+13:19:40.389 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Password123#]
+13:19:40.426 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:40.492 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:40.556 [Forwarding actions on session c00bbfbc5df9cf82cfb8776b9fb0d6f7 to remote] INFO  utils.WDListener - Find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:19:45.785 [Test worker] INFO  utils.WDListener - Find element with locator --> By.cssSelector: button[type='submit']
+13:19:45.805 [Test worker] INFO  utils.WDListener - Before click button
+13:19:45.995 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:46.035 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:46.065 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:46.349 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:46.649 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:46.922 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:47.226 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2
+13:19:47.264 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_negatives] success test -->registrationNegativeTest_WithSpaceInFirstName
+13:19:47.266 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:47.266831600
+13:19:48.737 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:50.119 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:50.120 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] start test -->searchCarNegativeTest_EmptyFieldCityValidateError
+13:19:50.139 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+13:19:50.218 [Test worker] INFO  utils.WDListener - use SendKeys to element input type []
+13:19:50.254 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+13:19:50.345 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [3/23/2026 - 3/28/2026]
+13:19:50.370 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //*[contains(text(), 'City is required')]
+13:19:50.371 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] success test -->searchCarNegativeTest_EmptyFieldCityValidateError
+13:19:50.372 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:50.372075700
+13:19:51.841 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:53.067 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:53.069 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] start test -->searchCarNegativeTest_EqualData
+13:19:53.102 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+13:19:53.192 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Rehovot]
+13:19:53.211 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+13:19:53.311 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [5/3/2026 - 5/3/2026]
+13:19:53.320 [Test worker] INFO  utils.WDListener - execute JSscript --> document.querySelector("button[type='submit']").removeAttribute("disabled")
+13:19:53.341 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:53.385 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:53.410 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:53.422 [Test worker] INFO  utils.WDListener - Before click button
+13:19:53.519 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:53.543 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:53.543 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] success test -->searchCarNegativeTest_EqualData
+13:19:53.544 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:53.544984200
+13:19:54.888 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:56.198 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:56.200 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] start test -->searchCarNegativeTest_StartDate_AfterEndDate
+13:19:56.227 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+13:19:56.333 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Rehovot]
+13:19:56.350 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+13:19:56.445 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [5/13/2026 - 5/11/2026]
+13:19:56.459 [Test worker] INFO  utils.WDListener - execute JSscript --> document.querySelector("button[type='submit']").removeAttribute("disabled")
+13:19:56.481 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:56.520 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:56.548 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:56.560 [Test worker] INFO  utils.WDListener - Before click button
+13:19:56.660 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:19:56.678 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //*[contains(text(), 'Second date must be after first date')]
+13:19:56.699 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:19:56.699 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] success test -->searchCarNegativeTest_StartDate_AfterEndDate
+13:19:56.706 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:19:56.706191200
+13:19:58.165 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:19:59.630 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:19:59.631 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] start test -->searchCarNegativeTest_WrongFirstData
+13:19:59.654 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+13:19:59.761 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Rehovot]
+13:19:59.783 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+13:19:59.866 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [5/2/2026 - 5/3/2026]
+13:19:59.880 [Test worker] INFO  utils.WDListener - execute JSscript --> document.querySelector("button[type='submit']").removeAttribute("disabled")
+13:19:59.903 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:59.968 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:19:59.998 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:20:00.013 [Test worker] INFO  utils.WDListener - Before click button
+13:20:00.208 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:20:00.251 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:20:00.295 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:20:00.296 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] success test -->searchCarNegativeTest_WrongFirstData
+13:20:00.297 [Test worker] INFO  manager.AppManager - Start testing2026-05-03 : 13:20:00.297327300
+13:20:01.691 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+13:20:02.979 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+13:20:02.981 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] start test -->searchCarNegativeTest_WrongSecondData
+13:20:03.004 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+13:20:03.108 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Rehovot]
+13:20:03.130 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+13:20:03.219 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [5/3/2026 - 5/1/2026]
+13:20:03.229 [Test worker] INFO  utils.WDListener - execute JSscript --> document.querySelector("button[type='submit']").removeAttribute("disabled")
+13:20:03.247 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:20:03.279 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:20:03.303 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+13:20:03.315 [Test worker] INFO  utils.WDListener - Before click button
+13:20:03.392 [Test worker] INFO  utils.WDListener - After click to element --> button
+13:20:03.420 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:20:03.434 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //*[contains(text(), 'Second date must be after first date')]
+13:20:03.460 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+13:20:03.460 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_negatives] success test -->searchCarNegativeTest_WrongSecondData
+13:20:03.463 [Test worker] INFO  utils.TestNGListener - Information of finish test: Sun May 03 13:20:03 IDT 2026
