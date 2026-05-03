@@ -14,7 +14,7 @@ import static utils.PropertiesReader.getProperty;
 public class LoginTests_negatives extends AppManager {
     SoftAssert softAssert = new SoftAssert();
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithoutBigEnglishLetter() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -29,7 +29,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithoutSmallEnglishLetter() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -44,7 +44,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WOSpecSymbol() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -59,7 +59,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithoutDigit() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -74,7 +74,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithoutLenghLessThan8Characters() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -91,7 +91,7 @@ public class LoginTests_negatives extends AppManager {
 
     // ADDITION TESTS
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongEmail_Empty() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -111,7 +111,7 @@ public class LoginTests_negatives extends AppManager {
         softAssert.assertAll();
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithoutSpecialCharacter() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -126,7 +126,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithRussianLetters() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -141,7 +141,7 @@ public class LoginTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("Login or Password incorrect"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void loginNegativeTest_WrongPassword_WithHebrewLetters() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))

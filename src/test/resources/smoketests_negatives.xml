@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="suite1" verbose="1">
+    <test name="smoketests_negatives">
+        <groups>
+            <run>
+                <include name="negative"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="ui_tests.LoginTests_negatives"/>
+            <class name="ui_tests.RegistrationTests_negatives"/>
+            <class name="ui_tests.SearchCarTests_negatives"/>
+        </classes>
+    </test>
+</suite>

@@ -16,13 +16,13 @@ import static utils.UserFactory.*;
 public class RegistrationTests_positives extends AppManager {
     RegistrationPage registrationPage;
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void goToRegistrationPage(){
         new HomePage(getDriver()).clickBtnSignUp();
         registrationPage = new RegistrationPage(getDriver());
     }
 
-    @Test
+    @Test(groups = "smoke")
     public void registrationPositiveTest(){
         int i = new Random().nextInt(1000);
         User user = User.builder()
@@ -38,7 +38,7 @@ public class RegistrationTests_positives extends AppManager {
                 .isTextInPopUpMessagePresent("You are logged in success"));
     }
 
-    @Test
+    @Test(groups = "smoke")
     public void registrationPositiveTest_WithFaker(){
         User user = positiveUser();
         registrationPage.typeRegistrationForm(user);

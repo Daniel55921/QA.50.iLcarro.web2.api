@@ -14,13 +14,13 @@ public class RegistrationTests_negatives extends AppManager {
     RegistrationPage registrationPage;
     SoftAssert softAssert = new SoftAssert();
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void goToRegistrationPage(){
         new HomePage(getDriver()).clickBtnSignUp();
         registrationPage = new RegistrationPage(getDriver());
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithPopUpPage() {
         User user = User.builder()
                 .firstName("Victor")
@@ -35,7 +35,7 @@ public class RegistrationTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("User already exists"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithSpaceInFirstName() {
         User user = User.builder()
                 .firstName(" ")
@@ -50,7 +50,7 @@ public class RegistrationTests_negatives extends AppManager {
                 .isTextInPopUpMessagePresent("must not be blank"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithSoftAssert() {
         User user = User.builder()
                 .firstName("Victor")
@@ -65,7 +65,7 @@ public class RegistrationTests_negatives extends AppManager {
         softAssert.assertAll();
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithAllEmptyFields() {
         User user = User.builder()
                 .firstName("")
@@ -91,7 +91,7 @@ public class RegistrationTests_negatives extends AppManager {
         softAssert.assertAll();
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithEmptyCheckBox() {
         User user = User.builder()
                 .firstName("Victor")
@@ -104,7 +104,7 @@ public class RegistrationTests_negatives extends AppManager {
         softAssert.assertAll();
     }
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithEmptyLastName() {
         User user = User.builder()
                 .firstName("Victor")
@@ -121,7 +121,7 @@ public class RegistrationTests_negatives extends AppManager {
     }
     // при незаполнении других 3х полей в регистрации - результат аналогичен как с EmptyLastName (тест проходит)
 
-    @Test
+    @Test(groups = "negative")
     public void registrationNegativeTest_WithDigitInName() {
         User user = User.builder()
                 .firstName("8")

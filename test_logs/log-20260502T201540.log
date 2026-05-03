@@ -1,0 +1,40 @@
+20:15:40.948 [Test worker] INFO  utils.TestNGListener - Information of start test: Sat May 02 20:15:40 IDT 2026
+20:15:40.980 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.AddNewCarTests] start test -->addNewCarPositiveTest
+20:15:40.980 [Test worker] INFO  utils.TestNGListener - test skipped -->addNewCarPositiveTest
+20:15:40.997 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_positives] start test -->loginPositiveTest
+20:15:41.003 [Test worker] INFO  manager.AppManager - start test loginPositiveTestwith user User(email=victor444@smd.com, password=Password123#, firstName=null, lastName=null)
+20:15:41.004 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_positives] test failed -->loginPositiveTest
+20:15:41.004 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.004 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_positives] start test -->loginPositiveTest_WithPopUpPage
+20:15:41.012 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.LoginTests_positives] test failed -->loginPositiveTest_WithPopUpPage
+20:15:41.012 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.015 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] start test -->iconFacebookNavigationTest
+20:15:41.015 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] test failed -->iconFacebookNavigationTest
+20:15:41.015 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.015 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] start test -->iconInstagramNavigationTest
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] test failed -->iconInstagramNavigationTest
+20:15:41.019 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] start test -->iconSlackNavigationTest
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] test failed -->iconSlackNavigationTest
+20:15:41.019 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] start test -->iconTelegramNavigationTest
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] test failed -->iconTelegramNavigationTest
+20:15:41.019 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.019 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] start test -->iconVKNavigationTest
+20:15:41.025 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Footers] test failed -->iconVKNavigationTest
+20:15:41.025 [Test worker] ERROR utils.TestNGListener - Error
+20:15:41.032 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Headers] start test -->authUserHeaderTests
+20:15:41.032 [Test worker] INFO  utils.TestNGListener - test skipped -->authUserHeaderTests
+20:15:41.034 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Headers] start test -->searchNavigationTest
+20:15:41.034 [Test worker] INFO  utils.TestNGListener - test skipped -->searchNavigationTest
+20:15:41.034 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.NavigationTests_Headers] start test -->termsOfUseNavigationTest
+20:15:41.041 [Test worker] INFO  utils.TestNGListener - test skipped -->termsOfUseNavigationTest
+20:15:41.045 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_positives] start test -->registrationPositiveTest
+20:15:41.045 [Test worker] INFO  utils.TestNGListener - test skipped -->registrationPositiveTest
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.RegistrationTests_positives] start test -->registrationPositiveTest_WithFaker
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - test skipped -->registrationPositiveTest_WithFaker
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_positives] start test -->searchCarPositiveTest
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - test skipped -->searchCarPositiveTest
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_positives] start test -->searchCarPositiveTestWithCalendar
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - test skipped -->searchCarPositiveTestWithCalendar
+20:15:41.047 [Test worker] INFO  utils.TestNGListener - Information of finish test: Sat May 02 20:15:41 IDT 2026

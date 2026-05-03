@@ -16,7 +16,7 @@ public class SearchCarTests_negatives extends AppManager {
     SoftAssert softAssert = new SoftAssert();
     HomePage homePage;
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void openHomePage() {
         homePage = new HomePage(getDriver());
     }
@@ -31,7 +31,7 @@ public class SearchCarTests_negatives extends AppManager {
         homePage.clickBtnYalla();
     }
 
-    @Test
+    @Test(groups = "negative")
     public void searchCarNegativeTest_EmptyFieldCityValidateError() {
         String city = "";
         LocalDate startDate = LocalDate.of(2026, 3, 23);
@@ -41,7 +41,7 @@ public class SearchCarTests_negatives extends AppManager {
                 .isTextInErrorPresent("City is required"));
     }
 
-    @Test
+    @Test(groups = "negative")
     public void searchCarNegativeTest_EqualData() {
         String city = "Rehovot";
         LocalDate startDate = LocalDate.now();
@@ -52,7 +52,7 @@ public class SearchCarTests_negatives extends AppManager {
                 .isTextInErrorPresent("You can't book car for less than a day"),"You can't book car for less than a day");
     }
 
-    @Test
+    @Test(groups = "negative")
     public void searchCarNegativeTest_WrongFirstData() {
         String city = "Rehovot";
         LocalDate startDate = LocalDate.now().minusDays(1);
@@ -65,7 +65,7 @@ public class SearchCarTests_negatives extends AppManager {
                 .isTextInErrorPresent("You can't book car for less than a day"),"You can't book car for less than a day");
     }
 
-    @Test
+    @Test(groups = "negative")
     public void searchCarNegativeTest_WrongSecondData() {
         String city = "Rehovot";
         LocalDate startDate = LocalDate.now();
@@ -80,7 +80,7 @@ public class SearchCarTests_negatives extends AppManager {
                 .isTextInErrorPresent("You can't book car for less than a day"),"You can't book car for less than a day");
     }
 
-    @Test
+    @Test(groups = "negative")
     public void searchCarNegativeTest_StartDate_AfterEndDate() {
         String city = "Rehovot";
         LocalDate startDate = LocalDate.now().plusDays(10);

@@ -20,7 +20,7 @@ HomePage homePage;
 LoginPage loginPage;
 LetTheCarWorkPage letTheCarWorkPage;
 
-@BeforeMethod
+@BeforeMethod(alwaysRun = true)
     public void openLetTheCarWorkPage(){
     User user = User.builder()
             .email(getProperty("base.properties","login"))
@@ -37,7 +37,7 @@ LetTheCarWorkPage letTheCarWorkPage;
 
 }
 
-@Test
+@Test(groups = "smoke")
     public void addNewCarPositiveTest(){
     Car car = CarFactory.positiveCar();
     letTheCarWorkPage.typeAddNewCarForm(car);

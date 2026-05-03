@@ -1,0 +1,19 @@
+19:05:35.060 [Test worker] INFO  manager.AppManager - Start testing2026-04-26 : 19:05:35.060996800
+19:05:39.734 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+19:05:40.263 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+19:05:41.562 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //a[text() ='Log in']
+19:05:41.609 [Test worker] INFO  utils.WDListener - Before click a
+19:05:42.967 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: email
+19:05:43.358 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [victor444@smd.com]
+19:05:43.482 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: password
+19:05:43.684 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Password123#]
+19:05:43.781 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //button[@type='submit']
+19:05:43.816 [Test worker] INFO  utils.WDListener - Before click button
+19:05:44.051 [Test worker] INFO  utils.WDListener - After click to element --> button
+19:05:44.114 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:44.155 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:44.446 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:44.746 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:45.058 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:45.358 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:05:45.680 [Test worker] INFO  utils.WDListener - Find element with locator --> By.xpath: //mat-dialog-container//h2

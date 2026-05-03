@@ -13,22 +13,22 @@ import static utils.PropertiesReader.getProperty;
 public class NavigationTests_Headers extends AppManager {
         HomePage homePage;
 
-        @BeforeMethod
+        @BeforeMethod(alwaysRun = true)
         public void ensureHomePage() {
             homePage = new HomePage(getDriver());
         }
 
-        @Test
+        @Test(groups = "smoke")
         public void searchNavigationTest() {
             Assert.assertTrue(homePage.clickHeaderItemAndCheckURL(HeaderMenuItem.SEARCH, "/search"));
         }
 
-        @Test
+        @Test(groups = "smoke")
         public void termsOfUseNavigationTest() {
             Assert.assertTrue(homePage.clickHeaderItemAndCheckURL(HeaderMenuItem.TERMS_OF_USE, "/terms"));
         }
 
-        @Test
+        @Test(groups = "smoke")
         public void authUserHeaderTests() {
             User user = User.builder()
                     .email(getProperty("base.properties","login"))

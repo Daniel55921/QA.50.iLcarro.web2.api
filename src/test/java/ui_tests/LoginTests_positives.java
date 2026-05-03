@@ -17,7 +17,7 @@ import static utils.PropertiesReader.*;
 public class LoginTests_positives extends AppManager {
     SoftAssert softAssert = new SoftAssert();
 
-    @Test
+    @Test(groups = "smoke")
     public void loginPositiveTest(Method method) {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))
@@ -32,7 +32,7 @@ public class LoginTests_positives extends AppManager {
         Assert.assertTrue(loginPage.isLoggedInDisplayed());
     }
 
-    @Test
+    @Test(groups = "smoke")
     public void loginPositiveTest_WithPopUpPage() {
         User user = User.builder()
                 .email(getProperty("base.properties","login"))

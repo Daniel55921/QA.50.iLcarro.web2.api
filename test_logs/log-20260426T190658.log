@@ -1,0 +1,13 @@
+19:06:58.235 [Test worker] INFO  utils.TestNGListener - Information of start test: Sun Apr 26 19:06:58 IDT 2026
+19:06:58.277 [Test worker] INFO  manager.AppManager - Start testing2026-04-26 : 19:06:58.277227400
+19:07:02.450 [Test worker] INFO  utils.WDListener - before Get https://ilcarro.web.app/search
+19:07:04.223 [Test worker] INFO  utils.WDListener - Open page https://ilcarro.web.app/search
+19:07:04.290 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_positives] start test -->searchCarPositiveTestWithCalendar
+19:07:04.493 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: city
+19:07:04.825 [Test worker] INFO  utils.WDListener - use SendKeys to element input type [Rehovot]
+19:07:04.937 [Test worker] INFO  utils.WDListener - Find element with locator --> By.id: dates
+19:07:05.365 [Test worker] INFO  utils.WDListener - Before click input
+19:07:06.684 [Test worker] ERROR utils.WDListener - created exception java.lang.reflect.InvocationTargetException
+19:07:06.699 [Test worker] INFO  utils.TestNGListener - [TestClass name=class ui_tests.SearchCarTests_positives] test failed -->searchCarPositiveTestWithCalendar
+19:07:06.699 [Test worker] ERROR utils.TestNGListener - Error
+19:07:06.731 [Test worker] INFO  utils.TestNGListener - Information of finish test: Sun Apr 26 19:07:06 IDT 2026
